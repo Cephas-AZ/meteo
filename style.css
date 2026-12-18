@@ -1,0 +1,137 @@
+/* Style minimal pour commencer : on l'améliorera à l'étape 5 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #e8f1fb;
+  color: #1d2733;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.app {
+  width: 100%;
+  max-width: 480px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+#search-form {
+  display: flex;
+  gap: 8px;
+}
+
+#city-input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #b8c7d9;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #2f6fb3;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #255a93;
+}
+
+#message {
+  margin-top: 16px;
+  min-height: 1.2em;
+}
+
+#message.error {
+  color: #b3261e;
+}
+
+#result {
+  margin-top: 16px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.temperature {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.forecast {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.day {
+  background: white;
+  border-radius: 10px;
+  padding: 10px 4px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  font-size: 0.9rem;
+}
+
+.day-name {
+  font-weight: bold;
+  text-transform: capitalize;
+  margin-bottom: 4px;
+}
+
+/* Fond dégradé façon ciel */
+body {
+  background: linear-gradient(180deg, #4a90d9 0%, #a9d1f5 100%);
+}
+
+h1 {
+  color: white;
+}
+
+/* Température actuelle avec grande icône */
+.current {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.big-icon {
+  font-size: 3.5rem;
+}
+
+.label {
+  color: #5a6b7d;
+  margin-bottom: 8px;
+}
+
+.day-icon {
+  font-size: 1.8rem;
+  margin: 4px 0;
+}
+
+/* Sur petit écran : les jours passent sur plusieurs lignes */
+@media (max-width: 420px) {
+  .forecast {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
